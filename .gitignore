@@ -1,0 +1,28 @@
+# Virtual env
+venv/
+venv39/
+.venv/
+env/
+
+# ML models & data
+*.h5
+*.pt
+*.pkl
+*.dat
+*.wav
+*.mp3
+*.mp4
+*.avi
+
+models/
+processed/
+dataset/
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
